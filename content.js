@@ -37,13 +37,19 @@ window.CONTENT = {
   // Fotos de la sección Fotografía. Con "src" vacío se muestra un recuadro gris.
   // Cuando tengas las fotos, ponelas en la carpeta img/ y escribí: src: "img/mi-foto.jpg"
   // "pos" (opcional) decide qué parte de la foto queda visible cuando se recorta: "50% 20%" = centro, un poco arriba.
+  // Carrusel de fotos: se muestran enteras, sin recortes. Salen del portfolio publicado en matiaspallone.com.
+  // Para cambiar una foto, poné el nombre de otro archivo de matiaspallone.com/img/.
   fotos: [
-    { src: "img/auto-clasico.webp", pos: "50% 60%", titulo: { es: "Auto clásico", en: "Classic car" } },
-    { src: "img/editorial-perlas.webp", pos: "50% 22%", titulo: { es: "Editorial de moda — perlas", en: "Fashion editorial — pearls" } },
-    { src: "img/retrato-editorial.webp", pos: "50% 30%", titulo: { es: "Retrato editorial", en: "Editorial portrait" } },
-    { src: "img/vino.webp", pos: "50% 45%", titulo: { es: "Vino — Malbec", en: "Wine — Malbec" } },
-    { src: "img/perfume.webp", pos: "50% 45%", titulo: { es: "Producto — perfume", en: "Product — perfume" } },
-    { src: "img/escalera-bn.webp", pos: "50% 50%", titulo: { es: "Arquitectura en blanco y negro", en: "Black-and-white architecture" } }
+    { src: "https://matiaspallone.com/img/foto-22.webp", titulo: { es: "Editorial 2025", en: "Editorial 2025" } },
+    { src: "https://matiaspallone.com/img/foto-129.webp", titulo: { es: "Editorial II", en: "Editorial II" } },
+    { src: "https://matiaspallone.com/img/foto-143.webp", titulo: { es: "Editorial IV", en: "Editorial IV" } },
+    { src: "https://matiaspallone.com/img/foto-148.webp", titulo: { es: "Editorial I", en: "Editorial I" } },
+    { src: "https://matiaspallone.com/img/foto-174.webp", titulo: { es: "Editorial III", en: "Editorial III" } },
+    { src: "https://matiaspallone.com/img/foto-200.webp", titulo: { es: "Editorial V", en: "Editorial V" } },
+    { src: "https://matiaspallone.com/img/foto-115.webp", titulo: { es: "Editorial II", en: "Editorial II" } },
+    { src: "https://matiaspallone.com/img/foto-138.webp", titulo: { es: "Editorial IV", en: "Editorial IV" } },
+    { src: "https://matiaspallone.com/img/foto-158.webp", titulo: { es: "Editorial I", en: "Editorial I" } },
+    { src: "https://matiaspallone.com/img/foto-203.webp", titulo: { es: "Editorial V", en: "Editorial V" } }
   ],
 
   // Proyectos web. Para sumar uno nuevo: copiá un bloque, pegalo y cambiá los textos.
@@ -170,6 +176,8 @@ window.CONTENT = {
       frase: "Imagen, marca y sitio web como un solo lenguaje. Para marcas de ropa y accesorios, desde el moodboard hasta la pantalla.",
       fotografia_title: "Fotografía",
       fotos_link: "Ver portfolio completo",
+      fotos_prev: "Fotos anteriores",
+      fotos_next: "Fotos siguientes",
       web_title: "Diseño web", web_sub: "UI / UX · Sistemas visuales",
       proyecto_online: "Proyecto web", proyecto_desarrollo: "Proyecto web · en desarrollo",
       ver_sitio: "Ver sitio", proximamente: "Próximamente", captura_de: "Captura de",
@@ -195,6 +203,8 @@ window.CONTENT = {
       frase: "Image, brand and website as a single language. For clothing and accessories brands, from moodboard to screen.",
       fotografia_title: "Photography",
       fotos_link: "View full portfolio",
+      fotos_prev: "Previous photos",
+      fotos_next: "Next photos",
       web_title: "Web design", web_sub: "UI / UX · Visual systems",
       proyecto_online: "Web project", proyecto_desarrollo: "Web project · in development",
       ver_sitio: "Visit site", proximamente: "Coming soon", captura_de: "Screenshot of",

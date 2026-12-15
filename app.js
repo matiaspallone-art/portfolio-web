@@ -33,6 +33,12 @@
     return /^img\/[A-Za-z0-9._\-\/]+$/.test(path || "") && path.indexOf("..") === -1 ? path : "";
   }
 
+  // Fotos del carrusel: rutas internas (img/...) o fotos del portfolio publicado en matiaspallone.com/img/.
+  function safePhoto(path) {
+    if (safeAsset(path)) return path;
+    return /^https:\/\/matiaspallone\.com\/img\/[A-Za-z0-9._\-]+$/.test(path || "") ? path : "";
+  }
+
   function tile(item, fallbackLabel) {
     var t = el("div", "tile");
     var label = tr(item.titulo) || fallbackLabel || "";
@@ -121,7 +127,30 @@
     // Fotografía
     var fotos = document.getElementById("fotos");
     clear(fotos);
-    (C.fotos || []).forEach(function (f) { fotos.appendChild(tile(f)); });
+    (C.fotos || []).forEach(function (f, i) {
+      var src = safePhoto(f.src);
+      if (!src) return;
+      var fig = el("figure", "slide");
+      var img = el("img");
+      img.src = src;
+      img.alt = tr(f.descripcionVisual) || tr(f.titulo) || "";
+      img.loading = i < 2 ? "eager" : "lazy";
+      img.decoding = "async";
+      // Si una foto deja de existir en matiaspallone.com, se saca del carrusel en vez de verse rota.
+      img.addEventListener("error", function () { if (fig.parentNode) fig.parentNode.removeChild(fig); });
+      fig.appendChild(img);
+      var cap = el("figcaption");
+      cap.textContent = tr(f.titulo);
+      fig.appendChild(cap);
+      fotos.appendChild(fig);
+    });
+    var prev = document.getElementById("fotos-prev");
+    var next = document.getElementById("fotos-next");
+    function mover(dir) {
+      fotos.scrollBy({ left: dir * Math.max(fotos.clientWidth * 0.8, 240), behavior: "smooth" });
+    }
+    if (prev) { prev.onclick = function () { mover(-1); }; prev.setAttribute("aria-label", ui("fotos_prev")); }
+    if (next) { next.onclick = function () { mover(1); }; next.setAttribute("aria-label", ui("fotos_next")); }
     var fl = safeUrl(s.portfolioFotosUrl);
     var a = document.getElementById("fotos-link");
     if (fl) { a.href = fl; a.hidden = false; }
