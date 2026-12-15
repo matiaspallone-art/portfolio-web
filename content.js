@@ -15,9 +15,9 @@ window.CONTENT = {
   sitio: {
     nombre: "Matías Pallone",
 
-    // Portfolio de fotos (ya publicado). Cuando compres el dominio, reemplazá la url.
-    portfolioFotosUrl: "https://matiaspallone.com.ar",
-    portfolioFotosDominio: "matiaspallone.com.ar",
+    // Portfolio de fotos (ya publicado en matiaspallone.com).
+    portfolioFotosUrl: "https://matiaspallone.com",
+    portfolioFotosDominio: "matiaspallone.com",
 
     // Foto de "Sobre mí" (retrato). Para cambiarla, reemplazá el archivo en img/ o cambiá el nombre acá.
     sobreMiFoto: "img/matias-retrato.webp",
@@ -159,15 +159,15 @@ window.CONTENT = {
   // Textos fijos de la página (menú, títulos, servicios, sobre mí, etc.)
   ui: {
     es: {
-      meta_title: "Matías Pallone — Fotógrafo, director creativo y diseñador web",
-      meta_desc: "Portfolio de Matías Pallone: fotografía de moda, dirección creativa, branding y diseño web. Buenos Aires.",
+      meta_title: "Matías Pallone — Fotógrafo y diseñador web",
+      meta_desc: "Portfolio de Matías Pallone: fotografía de moda, branding y diseño web. Buenos Aires.",
       nav_fotografia: "Fotografía", nav_web: "Web", nav_arte: "Arte",
       nav_servicios: "Servicios", nav_contacto: "Contacto",
       lang_label: "Idioma",
       hero_hint_mouse: "Mové el mouse y bajá", hero_hint_touch: "Deslizá hacia abajo", proto_volver: "Volver al sitio", wa_label: "Escribime por WhatsApp", wa_text: "Hola Matías, vi tu portfolio y quería consultarte por ",
             hero_note: "[ Imagen de portada a pantalla completa — tu mejor foto editorial ]",
-      subtitulo: "Fotógrafo de moda  I  Director creativo  I  Diseñador web",
-      frase: "Imagen, marca y sitio web como un solo lenguaje. Dirección creativa para marcas de ropa y accesorios, desde el moodboard hasta la pantalla.",
+      subtitulo: "Fotógrafo de moda  I  Diseñador web",
+      frase: "Imagen, marca y sitio web como un solo lenguaje. Para marcas de ropa y accesorios, desde el moodboard hasta la pantalla.",
       fotografia_title: "Fotografía",
       fotos_link: "Ver portfolio completo",
       web_title: "Diseño web", web_sub: "UI / UX · Sistemas visuales",
@@ -175,25 +175,24 @@ window.CONTENT = {
       ver_sitio: "Ver sitio", proximamente: "Próximamente", captura_de: "Captura de",
       servicios_title: "Servicios",
       s1: "Fotografía de moda y editorial", s2: "Branding y sistemas visuales", s3: "Videografía",
-      s4: "Diseño web · UI / UX", s5: "Dirección creativa",
+      s4: "Diseño web · UI / UX",
       about_title: "Sobre mí", tile_retrato: "[ Retrato de Matías ]",
       about_lead: "Fotógrafo y director de arte con estudio propio en Buenos Aires.",
-      about_body: "Combino dirección creativa, producción visual, diseño web y gestión comercial. Trabajo con inteligencia artificial, Python y SQL para sumar a mi trabajo creativo y de negocio. Universidad de Palermo.",
+      about_body: "Producción visual, diseño web y gestión comercial. Trabajo con inteligencia artificial, Python y SQL para sumar a mi trabajo creativo y de negocio.",
       about_body2: "Me inspira el arte: la pintura de Caravaggio, Vermeer y Rembrandt, y el impresionismo de Claude Monet. Y la música, algunos de mis favoritos: el jazz de Coltrane, Thundercat, Tool y Allan Holdsworth.",
-      about_body3: "También disfruto trabajar con estadísticas, finanzas y gestión de negocios, un campo en el que trabajé durante muchos años.",
       contact_eyebrow: "Contacto", contact_big: "Trabajemos juntos",
       legal: "Todas las imágenes, textos y diseños de este sitio son obra de Matías Pallone. Todos los derechos reservados. Prohibida su reproducción, copia o uso sin autorización escrita."
     },
     en: {
-      meta_title: "Matías Pallone — Photographer, creative director and web designer",
-      meta_desc: "Portfolio of Matías Pallone: fashion photography, creative direction, branding and web design. Buenos Aires.",
+      meta_title: "Matías Pallone — Photographer and web designer",
+      meta_desc: "Portfolio of Matías Pallone: fashion photography, branding and web design. Buenos Aires.",
       nav_fotografia: "Photography", nav_web: "Web", nav_arte: "Art",
       nav_servicios: "Services", nav_contacto: "Contact",
       lang_label: "Language",
       hero_hint_mouse: "Move your mouse and scroll", hero_hint_touch: "Swipe down", proto_volver: "Back to site", wa_label: "Message me on WhatsApp", wa_text: "Hi Matías, I saw your portfolio and wanted to ask about ",
             hero_note: "[ Full-screen cover image — your best editorial photo ]",
-      subtitulo: "Fashion Photographer  I  Creative Director  I  Web Designer",
-      frase: "Image, brand and website as a single language. Creative direction for clothing and accessories brands, from moodboard to screen.",
+      subtitulo: "Fashion Photographer  I  Web Designer",
+      frase: "Image, brand and website as a single language. For clothing and accessories brands, from moodboard to screen.",
       fotografia_title: "Photography",
       fotos_link: "View full portfolio",
       web_title: "Web design", web_sub: "UI / UX · Visual systems",
@@ -201,12 +200,11 @@ window.CONTENT = {
       ver_sitio: "Visit site", proximamente: "Coming soon", captura_de: "Screenshot of",
       servicios_title: "Services",
       s1: "Fashion and editorial photography", s2: "Branding and visual systems", s3: "Videography",
-      s4: "Web design · UI / UX", s5: "Creative direction",
+      s4: "Web design · UI / UX",
       about_title: "About me", tile_retrato: "[ Portrait of Matías ]",
       about_lead: "Photographer and art director with my own studio in Buenos Aires.",
-      about_body: "I combine creative direction, visual production, web design and business management. I work with artificial intelligence, Python and SQL to add to my creative and business work. Universidad de Palermo.",
+      about_body: "Visual production, web design and business management. I work with artificial intelligence, Python and SQL to add to my creative and business work.",
       about_body2: "I'm inspired by art: the paintings of Caravaggio, Vermeer and Rembrandt, and the impressionism of Claude Monet. And in music, some of my favorites: the jazz of Coltrane, Thundercat, Tool and Allan Holdsworth.",
-      about_body3: "I also enjoy working with statistics, finance and business management, a field I worked in for many years.",
       contact_eyebrow: "Contact", contact_big: "Let's work together",
       legal: "All images, texts and designs on this site are the work of Matías Pallone. All rights reserved. Reproduction, copying or use without written permission is prohibited."
     }
