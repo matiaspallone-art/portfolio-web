@@ -77,28 +77,6 @@ window.CONTENT = {
     },
     {
       numero: "02",
-      nombre: "Andean Condor",
-      resumen: {
-        es: "Portfolio financiero con TradingView integrado.",
-        en: "Financial portfolio with integrated TradingView."
-      },
-      detalle: {
-        es: "Información de cada activo del fondo, cálculo de rendimientos e indicadores financieros. Estética sobria e institucional.",
-        en: "Information on each of the fund's assets, return calculations and financial indicators. A sober, institutional look."
-      },
-      url: "https://condor.matiaspallone.com.ar",
-      estado: "online",
-      imagen: "img/andean-condor-hq.jpg",
-      // fondo y ajuste del recuadro: "contain" muestra la imagen completa sin recortar
-      fondo: "#0b1220",
-      ajuste: "contain",
-      descripcionVisual: {
-        es: "Andean Condor: portada, resumen del portfolio y ficha de un activo.",
-        en: "Andean Condor: home, portfolio overview and an asset page."
-      }
-    },
-    {
-      numero: "03",
       nombre: "Meridiano",
       resumen: {
         es: "Sitio web para un estudio de arquitectura e interiorismo.",
@@ -115,25 +93,6 @@ window.CONTENT = {
       descripcionVisual: {
         es: "Recorrido animado de Meridiano: portada, proyectos, servicios, proceso de trabajo y contacto.",
         en: "Animated walkthrough of Meridiano: home, projects, services, work process and contact."
-      }
-    },
-    {
-      numero: "04",
-      nombre: "Retro Arcade",
-      resumen: {
-        es: "Arcade retro con juegos clásicos estilo Family de los 90.",
-        en: "Retro arcade with classic 90s Family-style games."
-      },
-      detalle: {
-        es: "Tetris, tanques estilo Battle City, plataformas y Pong contra la CPU. Ranking de puntajes guardado en la nube y música chiptune generada en el navegador. Desarrollado con HTML, CSS, JavaScript y Supabase.",
-        en: "Tetris, Battle City-style tanks, platformer and Pong against the CPU. High-score ranking saved in the cloud and chiptune music generated in the browser. Built with HTML, CSS, JavaScript and Supabase."
-      },
-      url: "https://arcade.matiaspallone.com.ar",
-      estado: "online",
-      imagen: "img/arcade-poster-hq.jpg",
-      descripcionVisual: {
-        es: "Pantalla de inicio del arcade con los cuatro juegos disponibles.",
-        en: "Arcade home screen with the four available games."
       }
     }
   ],
