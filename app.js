@@ -256,6 +256,8 @@
       var saved = window.localStorage.getItem("lang");
       if (LANGS.indexOf(saved) !== -1) return saved;
     } catch (e) { /* sin almacenamiento: no pasa nada */ }
+    // Buscadores (Google, Bing, etc.) siempre ven la versión en español, que es la principal del sitio.
+    if (/bot|crawl|spider|slurp|lighthouse|google|bing|duckduck|yandex|baidu|facebookexternalhit|whatsapp|twitterbot|linkedin/i.test(navigator.userAgent || "")) return "es";
     var nav = (navigator.language || "es").toLowerCase();
     return nav.indexOf("es") === 0 ? "es" : "en";
   }

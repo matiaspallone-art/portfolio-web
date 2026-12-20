@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /prototipo-portada
+Disallow: /prototipo-portada-llone
+Disallow: /prototipo-portada-uranio
+
+Sitemap: https://matiaspallone.com.ar/sitemap.xml

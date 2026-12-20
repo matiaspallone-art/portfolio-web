@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://matiaspallone.com.ar/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://matiaspallone.com.ar/img/og-matias-pallone.jpg</image:loc></image:image>
+    <image:image><image:loc>https://matiaspallone.com.ar/img/matias-retrato.webp</image:loc></image:image>
+    <image:image><image:loc>https://matiaspallone.com.ar/img/readcycle-poster-hq.jpg</image:loc></image:image>
+    <image:image><image:loc>https://matiaspallone.com.ar/img/meridiano-poster-hq.jpg</image:loc></image:image>
+    <image:image><image:loc>https://matiaspallone.com.ar/img/llone-poster.jpg</image:loc></image:image>
+  </url>
+</urlset>

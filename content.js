@@ -40,16 +40,16 @@ window.CONTENT = {
   // Carrusel de fotos: se muestran enteras, sin recortes. Salen del portfolio publicado en matiaspallone.com.
   // Para cambiar una foto, poné el nombre de otro archivo de matiaspallone.com/img/.
   fotos: [
-    { src: "https://matiaspallone.com/img/foto-22.webp", titulo: { es: "Editorial 2025", en: "Editorial 2025" } },
-    { src: "https://matiaspallone.com/img/foto-129.webp", titulo: { es: "Editorial II", en: "Editorial II" } },
-    { src: "https://matiaspallone.com/img/foto-143.webp", titulo: { es: "Editorial IV", en: "Editorial IV" } },
-    { src: "https://matiaspallone.com/img/foto-148.webp", titulo: { es: "Editorial I", en: "Editorial I" } },
-    { src: "https://matiaspallone.com/img/foto-174.webp", titulo: { es: "Editorial III", en: "Editorial III" } },
-    { src: "https://matiaspallone.com/img/foto-200.webp", titulo: { es: "Editorial V", en: "Editorial V" } },
-    { src: "https://matiaspallone.com/img/foto-115.webp", titulo: { es: "Editorial II", en: "Editorial II" } },
-    { src: "https://matiaspallone.com/img/foto-138.webp", titulo: { es: "Editorial IV", en: "Editorial IV" } },
-    { src: "https://matiaspallone.com/img/foto-158.webp", titulo: { es: "Editorial I", en: "Editorial I" } },
-    { src: "https://matiaspallone.com/img/foto-203.webp", titulo: { es: "Editorial V", en: "Editorial V" } }
+    { src: "https://matiaspallone.com/img/foto-22.webp", titulo: { es: "Editorial 2025", en: "Editorial 2025" }, descripcionVisual: { es: "Fotografía de moda editorial de Matías Pallone, Editorial 2025", en: "Editorial fashion photograph by Matías Pallone, Editorial 2025" } },
+    { src: "https://matiaspallone.com/img/foto-129.webp", titulo: { es: "Editorial II", en: "Editorial II" }, descripcionVisual: { es: "Fotografía de moda editorial de Matías Pallone, Editorial II", en: "Editorial fashion photograph by Matías Pallone, Editorial II" } },
+    { src: "https://matiaspallone.com/img/foto-143.webp", titulo: { es: "Editorial IV", en: "Editorial IV" }, descripcionVisual: { es: "Fotografía de moda editorial de Matías Pallone, Editorial IV", en: "Editorial fashion photograph by Matías Pallone, Editorial IV" } },
+    { src: "https://matiaspallone.com/img/foto-148.webp", titulo: { es: "Editorial I", en: "Editorial I" }, descripcionVisual: { es: "Fotografía de moda editorial de Matías Pallone, Editorial I", en: "Editorial fashion photograph by Matías Pallone, Editorial I" } },
+    { src: "https://matiaspallone.com/img/foto-174.webp", titulo: { es: "Editorial III", en: "Editorial III" }, descripcionVisual: { es: "Fotografía de moda editorial de Matías Pallone, Editorial III", en: "Editorial fashion photograph by Matías Pallone, Editorial III" } },
+    { src: "https://matiaspallone.com/img/foto-200.webp", titulo: { es: "Editorial V", en: "Editorial V" }, descripcionVisual: { es: "Fotografía de moda editorial de Matías Pallone, Editorial V", en: "Editorial fashion photograph by Matías Pallone, Editorial V" } },
+    { src: "https://matiaspallone.com/img/foto-115.webp", titulo: { es: "Editorial II", en: "Editorial II" }, descripcionVisual: { es: "Fotografía de moda editorial de Matías Pallone, Editorial II", en: "Editorial fashion photograph by Matías Pallone, Editorial II" } },
+    { src: "https://matiaspallone.com/img/foto-138.webp", titulo: { es: "Editorial IV", en: "Editorial IV" }, descripcionVisual: { es: "Fotografía de moda editorial de Matías Pallone, Editorial IV", en: "Editorial fashion photograph by Matías Pallone, Editorial IV" } },
+    { src: "https://matiaspallone.com/img/foto-158.webp", titulo: { es: "Editorial I", en: "Editorial I" }, descripcionVisual: { es: "Fotografía de moda editorial de Matías Pallone, Editorial I", en: "Editorial fashion photograph by Matías Pallone, Editorial I" } },
+    { src: "https://matiaspallone.com/img/foto-203.webp", titulo: { es: "Editorial V", en: "Editorial V" }, descripcionVisual: { es: "Fotografía de moda editorial de Matías Pallone, Editorial V", en: "Editorial fashion photograph by Matías Pallone, Editorial V" } }
   ],
 
   // Proyectos web. Para sumar uno nuevo: copiá un bloque, pegalo y cambiá los textos.
@@ -124,8 +124,8 @@ window.CONTENT = {
   // Textos fijos de la página (menú, títulos, servicios, sobre mí, etc.)
   ui: {
     es: {
-      meta_title: "Matías Pallone — Fotógrafo y diseñador web",
-      meta_desc: "Portfolio de Matías Pallone: fotografía de moda, branding y diseño web. Buenos Aires.",
+      meta_title: "Matías Pallone | Fotógrafo de moda y diseñador web en Buenos Aires",
+      meta_desc: "Fotografía de moda, editorial y de producto, y diseño de páginas web para marcas y emprendedores en Buenos Aires. Branding, videografía y dirección de arte.",
       nav_fotografia: "Fotografía", nav_web: "Web", nav_arte: "Arte",
       nav_servicios: "Servicios", nav_contacto: "Contacto",
       lang_label: "Idioma",
@@ -151,8 +151,8 @@ window.CONTENT = {
       legal: "Todas las imágenes, textos y diseños de este sitio son obra de Matías Pallone. Todos los derechos reservados. Prohibida su reproducción, copia o uso sin autorización escrita."
     },
     en: {
-      meta_title: "Matías Pallone — Photographer and web designer",
-      meta_desc: "Portfolio of Matías Pallone: fashion photography, branding and web design. Buenos Aires.",
+      meta_title: "Matías Pallone | Fashion photographer and web designer in Buenos Aires",
+      meta_desc: "Fashion, editorial and product photography, and website design for brands and small businesses in Buenos Aires. Branding, videography and art direction.",
       nav_fotografia: "Photography", nav_web: "Web", nav_arte: "Art",
       nav_servicios: "Services", nav_contacto: "Contact",
       lang_label: "Language",
